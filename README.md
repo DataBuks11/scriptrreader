@@ -1,19 +1,24 @@
-# Welcome to your Trading project
+# ScriptReader
+
+Welcome to your **DataBuks** project
 
 ## Project info
 
+**URL**: [https://www.lovewithtrade.com/](https://www.lovewithtrade.com/)
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
+**Use DataBuks**
 
-Simply visit the https://www.lovewithtrade.com/ 
+Simply visit the [DataBuks Project](https://www.lovewithtrade.com/) and start prompting.
 
+Changes made via **DataBuks** will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in **DataBuks**.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -57,12 +62,14 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
+## How can I deploy this project?
 
+Simply open [DataBuks](https://databuks.org) and click on Share -> Publish.
 
-## Can I connect a custom domain to my Lovable project?
+## Can I connect a custom domain to my DataBuks project?
 
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Read more here: [Setting up a custom domain](https://databuks.org)
