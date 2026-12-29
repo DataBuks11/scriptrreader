@@ -1,75 +1,40 @@
-# ScriptReader
+# ScriptReader (LoveWithTrade)
 
-Welcome to your **DataBuks** project
+A multi-user SaaS platform for automated cryptocurrency trading on Binance (Spot and USDT-M/COIN-M Futures), driven by Pine Script strategies.
 
-## Project info
+**Live:** [lovewithtrade.com](https://www.lovewithtrade.com) · [scriptrreader.lovable.app](https://scriptrreader.lovable.app)
 
-**URL**: [https://www.lovewithtrade.com/](https://www.lovewithtrade.com/)
+> Full architecture and module documentation lives in [`PROJECT_DOCUMENTATION.md`](./PROJECT_DOCUMENTATION.md).
 
-## How can I edit this code?
+## What it does
 
-There are several ways of editing your application.
+- **Pine Script engine** — admin- and user-created Pine Scripts evaluated in real time against market data, with automated buy/sell execution on Binance via HMAC-signed API calls
+- **Bot types** — indicator-driven trading bots and a market-maker module (dual-side quoting, dynamic spreads, inventory balancing); copy-trading and portfolio/DCA bots are planned
+- **Live market data** — continuous polling across timeframes (1m–1M), candlestick/trading charts, and signal previews
+- **Accounts & roles** — Supabase auth with role-based user/admin dashboards, multi-device session control with automatic revocation
+- **Wallet, subscriptions & credits** — wallet management, subscription/payment handling, and a coin-credit system for trade execution
+- **Telegram integration** — bot for channel-membership verification
+- **Realtime updates** — trade and account updates streamed through Supabase Realtime
 
-**Use DataBuks**
+## Tech stack
 
-Simply visit the [DataBuks Project](https://www.lovewithtrade.com/) and start prompting.
+- **Frontend:** React 18, Vite, TypeScript, Tailwind CSS, shadcn/ui (Radix), React Router, TanStack Query, Recharts, lightweight-charts
+- **Backend:** Supabase (Postgres, Auth, Realtime, Row Level Security) with Edge Functions for the Pine Script engine, Binance REST/WebSocket proxies, Telegram bot, and bot auto-stop
+- **Deployment:** Vercel
 
-Changes made via **DataBuks** will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in **DataBuks**.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Run locally
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/DataBuks11/scriptrreader.git
+cd scriptrreader
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+You will need a Supabase project configured for the app (see `supabase/` for schema/functions) and your own Binance API keys entered through the app's API-key form. Copy your environment values into a local `.env` file — never commit it.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Other scripts: `npm run build`, `npm run preview`, `npm run lint`, `npm test`.
 
-**Use GitHub Codespaces**
+## Disclaimer
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [DataBuks](https://databuks.org) and click on Share -> Publish.
-
-## Can I connect a custom domain to my DataBuks project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://databuks.org)
+Automated trading carries significant financial risk. This software is provided as-is; test strategies thoroughly before connecting real funds.
